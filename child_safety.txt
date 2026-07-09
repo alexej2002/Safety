@@ -1,0 +1,19 @@
+CHILD SAFETY AND MATURITY STANDARDS
+
+1. Age Restrictions and Eligibility
+You must be at least 18 years old to create an account and use this Application. We strictly prohibit minors (individuals under the age of 18) from registering, creating profiles, or interacting with other users. If we discover that a user is under 18, their account will be terminated immediately and permanently without warning.
+
+2. Zero Tolerance for Child Exploitation and Abuse
+We maintain a zero-tolerance policy against any form of child exploitation, abuse, or endangerment. It is strictly forbidden to upload, share, transmit, or solicit content related to:
+*   Child Sexual Abuse Material (CSAM) or Child Sexual Exploitation and Abuse (CSAE).
+*   The grooming of minors or any attempts to contact minors for sexual purposes.
+*   Any imagery, text, or depictions that sexualize or harm children.
+
+3. Reporting and Enforcement Mechanics
+Since we do not use automated photo verification tools at registration, we rely heavily on active community moderation and prompt human review:
+*   **In-App Reporting:** Every user profile and chat interface contains a prominent "Report" button. You are required to immediately report any suspected minor or any policy violations.
+*   **Blocking:** You can block any user at any time using the "Block" button to completely cease communication.
+*   **Human Review:** Our dedicated moderation team reviews all reported content manually within 24 hours. 
+
+4. Consequences of Violations
+Any violation of these Child Safety Standards will result in the immediate and permanent deletion of the offending account. Furthermore, we comply fully with local and international law enforcement. We will report any instances of CSAM/CSAE directly to the National Center for Missing & Exploited Children (NCMEC) and relevant authorities.
